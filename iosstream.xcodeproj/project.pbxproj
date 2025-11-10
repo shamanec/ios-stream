@@ -21,6 +21,7 @@
 		FF6A00342B69014D00CEB5A2 /* CocoaAsyncSocket in Frameworks */ = {isa = PBXBuildFile; productRef = FF6A00332B69014D00CEB5A2 /* CocoaAsyncSocket */; };
 		FF6A00362B69017B00CEB5A2 /* SocketServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF6A00352B69017B00CEB5A2 /* SocketServer.swift */; };
 		FF7A64DD2B78F16C00B3EC3B /* iosstreamUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF7A64DC2B78F16C00B3EC3B /* iosstreamUITests.swift */; };
+		FFBA36772D959F5E000F992D /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = FFBA36762D959F5E000F992D /* WebRTC */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -87,6 +88,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FF6A00342B69014D00CEB5A2 /* CocoaAsyncSocket in Frameworks */,
+				FFBA36772D959F5E000F992D /* WebRTC in Frameworks */,
 				FF6A00142B6900BB00CEB5A2 /* ReplayKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -213,6 +215,7 @@
 			name = broadcast;
 			packageProductDependencies = (
 				FF6A00332B69014D00CEB5A2 /* CocoaAsyncSocket */,
+				FFBA36762D959F5E000F992D /* WebRTC */,
 			);
 			productName = broadcast;
 			productReference = FF6A00112B6900BB00CEB5A2 /* broadcast.appex */;
@@ -309,6 +312,7 @@
 			mainGroup = FF6AFFF32B69009700CEB5A2;
 			packageReferences = (
 				FF6A00322B69014D00CEB5A2 /* XCRemoteSwiftPackageReference "CocoaAsyncSocket" */,
+				FFBA36752D959F5E000F992D /* XCRemoteSwiftPackageReference "WebRTC" */,
 			);
 			productRefGroup = FF6AFFFD2B69009700CEB5A2 /* Products */;
 			projectDirPath = "";
@@ -791,6 +795,14 @@
 				minimumVersion = 7.6.5;
 			};
 		};
+		FFBA36752D959F5E000F992D /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 134.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -798,6 +810,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = FF6A00322B69014D00CEB5A2 /* XCRemoteSwiftPackageReference "CocoaAsyncSocket" */;
 			productName = CocoaAsyncSocket;
+		};
+		FFBA36762D959F5E000F992D /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FFBA36752D959F5E000F992D /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

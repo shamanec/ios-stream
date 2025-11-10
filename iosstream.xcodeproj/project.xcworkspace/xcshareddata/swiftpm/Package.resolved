@@ -1,4 +1,5 @@
 {
+  "originHash" : "4bff3bd7b38f3b5afd4f223cec506b5673cf46ca1b99a45020b7d70a5d30c71e",
   "pins" : [
     {
       "identity" : "cocoaasyncsocket",
@@ -8,7 +9,16 @@
         "revision" : "dbdc00669c1ced63b27c3c5f052ee4d28f10150c",
         "version" : "7.6.5"
       }
+    },
+    {
+      "identity" : "webrtc",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/stasel/WebRTC.git",
+      "state" : {
+        "revision" : "5b2eb61cace7d62726b29a38b768b07d6bc55c45",
+        "version" : "134.0.0"
+      }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
